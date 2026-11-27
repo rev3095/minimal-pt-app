@@ -1,0 +1,17 @@
+body.glb, body.meta.json — 3D human muscle and skeleton model used by Minimal PT
+
+This model is a derivative of:
+  - "Z-Anatomy - The open source atlas of anatomy - CC-BY-SA 4.0"  (https://www.z-anatomy.com, https://github.com/LluisV/Z-Anatomy-Sample)
+  - "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/ ; license page https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html,
+    last updated 2025-02-27; earlier releases were licensed under CC Attribution-Share Alike 2.1 Japan)
+
+Changes made for Minimal PT (2026-11): selected the superficial muscles and bones of the Z-Anatomy muscular and
+skeletal systems, reduced the polygon count, merged them into one mesh, assigned a region index per muscle head
+(stored in the UV channel), computed joint positions and skin weights for posing, and compressed the file.
+Build scripts: tools/model/build_body.py, tools/model/pack.mjs.
+
+This derived model (body.glb and body.meta.json) is distributed under the Creative Commons
+Attribution-ShareAlike 4.0 International license: https://creativecommons.org/licenses/by-sa/4.0/
+If you redistribute or adapt it, keep the two attribution lines above and license your adaptation the same way.
+The license applies to these model files, not to the application's source code.
